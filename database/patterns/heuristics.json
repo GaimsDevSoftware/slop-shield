@@ -1,0 +1,46 @@
+{
+  "version": "0.1.0",
+  "updated_at": "2026-05-19",
+  "signals": {
+    "c2pa_label": {
+      "weight": 1.0,
+      "description": "YouTube AI-disclosure label satt av creator"
+    },
+    "community_confirmed": {
+      "weight": 0.95,
+      "description": "Kanal/video bekreftet i community-database"
+    },
+    "audio_pitch_variance": {
+      "weight": 0.35,
+      "description": "Lav pitch-varians indikerer TTS-stemme",
+      "threshold": 0.3
+    },
+    "audio_energy_flatness": {
+      "weight": 0.30,
+      "description": "Flat energi-kurve indikerer TTS",
+      "threshold": 0.25
+    },
+    "transcript_slop_density": {
+      "weight": 0.25,
+      "description": "Tetthet av AI-flaggede ord i transcript"
+    },
+    "transcript_type_token_ratio": {
+      "weight": 0.20,
+      "description": "Lav TTR indikerer begrenset vokabular"
+    },
+    "channel_upload_frequency": {
+      "weight": 0.15,
+      "description": "Over 4 opplastinger per dag er mistenkt"
+    },
+    "title_pattern_match": {
+      "weight": 0.10,
+      "description": "Kjente AI-clickbait-moenstre i tittel"
+    }
+  },
+  "thresholds": {
+    "homepage_filter": 0.82,
+    "in_video_warning": 0.55,
+    "ask_user": 0.40,
+    "community_min_flags": 15
+  }
+}
